@@ -20,7 +20,7 @@ public class RockPaperScissors {
                     validA = true;
                 } else {
                     System.out.println("Invalid input: " + playA);
-                    System.out.println("Please enter R, P, or S.\n");
+                    System.out.println("Please enter [R,P,S].\n");
                 }
             } while (!validA);
 
@@ -35,7 +35,7 @@ public class RockPaperScissors {
                     validB = true;
                 } else {
                     System.out.println("Invalid input: " + playB);
-                    System.out.println("Please enter R, P, or S.\n");
+                    System.out.println("Please enter [R,P,S].\n");
                 }
             } while (!validB);
 
@@ -80,7 +80,7 @@ public class RockPaperScissors {
                     validPlayAgain = true;
                 } else {
                     System.out.println("Invalid input: " + playAgain);
-                    System.out.println("Please enter Y or N.\n");
+                    System.out.println("Please enter (Y/N).\n");
                 }
             } while (!validPlayAgain);
 
